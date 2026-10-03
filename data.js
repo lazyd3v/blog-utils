@@ -1185,6 +1185,15 @@ export const TRIPS = [
     lat: 42.132000,
     long: 8.596000,
   },
+  {
+    // Trip dates: 21–24 September 2026.
+    countryId: "380",
+    city: "Rome",
+    date: "21-09-2026",
+    lat: 41.902782,
+    long: 12.496365,
+    isNewTrip: true,
+  },
 ];
 
 export let UNIQUE_COUNTRIES_VISITED = new Set();
