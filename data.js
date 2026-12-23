@@ -672,8 +672,8 @@ export const TRIPS = [
     countryId: "250",
     city: "Étretat",
     date: "26-02-2022",
-    lat: 49.4224,
-    long: 0.1218,
+    lat: 49.706690,
+    long: 0.205230,
     isNewTrip: true,
   },
   {
@@ -717,8 +717,8 @@ export const TRIPS = [
     countryId: "250",
     city: "Étretat",
     date: "18-06-2022",
-    lat: 49.4224,
-    long: 0.1218,
+    lat: 49.706690,
+    long: 0.205230,
     isNewTrip: true,
   },
   {
@@ -1193,6 +1193,28 @@ export const TRIPS = [
     lat: 41.902782,
     long: 12.496365,
     isNewTrip: true,
+  },
+  {
+    countryId: "250",
+    city: "Rouen",
+    date: "11-11-2026",
+    lat: 49.443130,
+    long: 1.099320,
+    isNewTrip: true,
+  },
+  {
+    countryId: "250",
+    city: "Étretat",
+    date: "11-11-2026",
+    lat: 49.706690,
+    long: 0.205230,
+  },
+  {
+    countryId: "250",
+    city: "Honfleur",
+    date: "12-11-2026",
+    lat: 49.419850,
+    long: 0.232940,
   },
 ];
 
